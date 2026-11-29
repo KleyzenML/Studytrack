@@ -1,0 +1,58 @@
+import 'package:material_ui/material_ui.dart';
+
+/// Светлая тема: тёплый молочный фон, кремовые поверхности, графитовый текст,
+/// акцент «глина». Все пары текст/фон проверены на контраст ≥ 4.5:1
+/// (см. test/app/theme_contrast_test.dart).
+const ColorScheme stLightColorScheme = ColorScheme(
+  brightness: Brightness.light,
+  primary: Color(0xFFA0603B),
+  onPrimary: Color(0xFFFFFFFF),
+  primaryContainer: Color(0xFFF0DCCB),
+  onPrimaryContainer: Color(0xFF4A2A15),
+  secondary: Color(0xFF55725F),
+  onSecondary: Color(0xFFFFFFFF),
+  secondaryContainer: Color(0xFFDCE7DE),
+  onSecondaryContainer: Color(0xFF223229),
+  error: Color(0xFFB5483C),
+  onError: Color(0xFFFFFFFF),
+  surface: Color(0xFFFAF6EF),
+  onSurface: Color(0xFF2B2A28),
+  onSurfaceVariant: Color(0xFF6B655C),
+  outline: Color(0xFF7D766B),
+  outlineVariant: Color(0xFFE3D9C9),
+  surfaceContainerLowest: Color(0xFFFFFFFF),
+  surfaceContainerLow: Color(0xFFFFFDF8),
+  surfaceContainer: Color(0xFFF1EADF),
+  surfaceContainerHigh: Color(0xFFECE4D7),
+  surfaceContainerHighest: Color(0xFFE6DDCE),
+  shadow: Color(0xFF000000),
+  scrim: Color(0xFF000000),
+);
+
+/// Тёмная тема: почти чёрный фон (не чистый #000), мягкие тёмные поверхности,
+/// тёплый светлый текст, зелёный акцент.
+const ColorScheme stDarkColorScheme = ColorScheme(
+  brightness: Brightness.dark,
+  primary: Color(0xFF7FB88F),
+  onPrimary: Color(0xFF0B2012),
+  primaryContainer: Color(0xFF1F3A28),
+  onPrimaryContainer: Color(0xFFC6EBD0),
+  secondary: Color(0xFFC9A27A),
+  onSecondary: Color(0xFF2A1B09),
+  secondaryContainer: Color(0xFF3A2D1E),
+  onSecondaryContainer: Color(0xFFF0DCC4),
+  error: Color(0xFFE07B6E),
+  onError: Color(0xFF3A0C07),
+  surface: Color(0xFF0D0F0E),
+  onSurface: Color(0xFFECE8DF),
+  onSurfaceVariant: Color(0xFFA7ADA6),
+  outline: Color(0xFF5F6A64),
+  outlineVariant: Color(0xFF2A312E),
+  surfaceContainerLowest: Color(0xFF0A0C0B),
+  surfaceContainerLow: Color(0xFF131715),
+  surfaceContainer: Color(0xFF181D1A),
+  surfaceContainerHigh: Color(0xFF1E2421),
+  surfaceContainerHighest: Color(0xFF262D29),
+  shadow: Color(0xFF000000),
+  scrim: Color(0xFF000000),
+);

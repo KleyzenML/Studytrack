@@ -1,0 +1,829 @@
+{
+  "@@locale": "ru",
+  "appTitle": "StudyTrack",
+  "appSlogan": "Порядок в мыслях. Порядок в жизни.",
+  "navHome": "Главная",
+  "navJournal": "Дневник",
+  "navNotes": "Заметки",
+  "navTasks": "Задачи",
+  "navGoals": "Цели",
+  "menuTooltip": "Меню",
+  "menuAnalytics": "Аналитика",
+  "menuSettings": "Настройки",
+  "placeholderTitle": "Скоро здесь",
+  "placeholderHome": "Здесь появится обзор вашего дня.",
+  "placeholderJournal": "Здесь появятся ваши записи дневника.",
+  "placeholderTasks": "Здесь появятся задачи, напоминания и планы.",
+  "placeholderGoals": "Здесь появятся ваши цели и достижения.",
+  "placeholderAnalytics": "Здесь появится ваша личная аналитика. Вы сами выбираете, что отслеживать.",
+  "settingsTitle": "Настройки",
+  "settingsLanguageSection": "Язык",
+  "settingsThemeSection": "Тема",
+  "languageSystem": "Как в системе",
+  "languageRussian": "Русский",
+  "languageEnglish": "English",
+  "themeSystem": "Как в системе",
+  "themeLight": "Светлая",
+  "themeDark": "Тёмная",
+  "actionUndo": "Отменить",
+  "actionCancel": "Отмена",
+  "actionSave": "Сохранить",
+  "actionDelete": "Удалить",
+  "actionRetry": "Повторить",
+  "genericError": "Что-то пошло не так. Попробуйте ещё раз.",
+  "notesSearchHint": "Поиск по заметкам",
+  "notesSearchClear": "Очистить поиск",
+  "notesFilterTooltip": "Фильтры и сортировка",
+  "notesFilterTitle": "Фильтры",
+  "notesSortSection": "Сортировка",
+  "notesSortUpdated": "По изменению",
+  "notesSortCreated": "По дате создания",
+  "notesCategorySection": "Категория",
+  "notesTagSection": "Теги",
+  "notesFilterAll": "Все",
+  "notesClearFilters": "Сбросить фильтры",
+  "notesManageCategories": "Управление категориями",
+  "notesEmptyTitle": "Пока нет заметок",
+  "notesEmptyMessage": "Запишите мысль за пару касаний.",
+  "notesNewAction": "Новая заметка",
+  "notesNoResultsTitle": "Ничего не найдено",
+  "notesNoResultsMessage": "Попробуйте другое слово или сбросьте фильтры.",
+  "notesLoadError": "Не удалось загрузить заметки.",
+  "noteUntitled": "Без названия",
+  "notePin": "Закрепить заметку",
+  "noteUnpin": "Открепить заметку",
+  "noteDelete": "Удалить заметку",
+  "noteDeleted": "Заметка удалена",
+  "noteTitleHint": "Заголовок",
+  "noteContentHint": "Начните писать…",
+  "noteCategoryNone": "Без категории",
+  "noteTagHint": "Добавить тег",
+  "noteNotFound": "Заметка недоступна",
+  "noteNotFoundMessage": "Возможно, она была удалена.",
+  "noteSaveError": "Не удалось сохранить заметку",
+  "categorySheetTitle": "Категории",
+  "categoryNewHint": "Новая категория",
+  "categoryAdd": "Добавить категорию",
+  "categoryRename": "Переименовать категорию",
+  "categoryDeleteTooltip": "Удалить категорию",
+  "categoryDeleteTitle": "Удалить категорию?",
+  "categoryDeleteBody": "«{name}» будет удалена. Заметки останутся, они просто потеряют эту категорию.",
+  "actionDone": "Готово",
+  "categoryNone": "Без категории",
+  "tasksTabActive": "Активные",
+  "tasksTabDone": "Сделано",
+  "tasksTabCancelled": "Отменены",
+  "tasksSectionOverdue": "Ранее",
+  "tasksSectionToday": "Сегодня",
+  "tasksSectionUpcoming": "Впереди",
+  "tasksSectionNoDate": "Без даты",
+  "tasksSectionDoneToday": "Сделано сегодня",
+  "tasksMoveToToday": "На сегодня",
+  "tasksAllCategories": "Все",
+  "tasksManageCategories": "Категории",
+  "tasksNewAction": "Новая задача",
+  "tasksLoadError": "Не удалось загрузить задачи.",
+  "tasksEmptyTitle": "Пока нет задач",
+  "tasksEmptyMessage": "Запишите, что хотите успеть.",
+  "tasksNoResultsTitle": "В этой категории пусто",
+  "tasksNoResultsMessage": "Выберите другую категорию или покажите все задачи.",
+  "tasksShowAll": "Показать все",
+  "tasksDoneEmptyTitle": "Пока ничего не выполнено",
+  "tasksDoneEmptyMessage": "Выполненные задачи будут храниться здесь.",
+  "tasksCancelledEmptyTitle": "Нет отменённых задач",
+  "tasksCancelledEmptyMessage": "Здесь появятся задачи, от которых вы отказались.",
+  "taskDoneTooltip": "Отметить выполненной",
+  "taskReopenTooltip": "Вернуть в активные",
+  "taskCompleted": "Задача выполнена",
+  "taskDeleted": "Задача удалена",
+  "taskRepeatsSemantics": "Повторяется",
+  "dueToday": "Сегодня",
+  "dueTomorrow": "Завтра",
+  "dueYesterday": "Вчера",
+  "priorityLow": "Низкий",
+  "priorityMedium": "Средний",
+  "priorityHigh": "Высокий",
+  "weekdayMon": "Пн",
+  "weekdayTue": "Вт",
+  "weekdayWed": "Ср",
+  "weekdayThu": "Чт",
+  "weekdayFri": "Пт",
+  "weekdaySat": "Сб",
+  "weekdaySun": "Вс",
+  "repeatNone": "Не повторять",
+  "repeatDaily": "Каждый день",
+  "repeatWeekly": "Каждую неделю",
+  "repeatMonthly": "Каждый месяц",
+  "repeatWeekdays": "По дням недели",
+  "repeatExplanation": "Следующая задача появится, когда вы выполните эту.",
+  "taskEditorNewTitle": "Новая задача",
+  "taskEditorEditTitle": "Задача",
+  "taskMoreActions": "Другие действия",
+  "taskTitleHint": "Что нужно сделать?",
+  "taskDescriptionHint": "Подробности (по желанию)",
+  "taskDueDateLabel": "Дата",
+  "taskTimeLabel": "Время",
+  "taskNotSet": "Не задано",
+  "taskClearDate": "Убрать дату",
+  "taskClearTime": "Убрать время",
+  "taskRepeatLabel": "Повтор",
+  "taskCategoryLabel": "Категория",
+  "taskPriorityLabel": "Приоритет",
+  "taskSubtasksLabel": "Подзадачи",
+  "taskSubtaskHint": "Подзадача",
+  "taskAddSubtask": "Добавить подзадачу",
+  "taskRemoveSubtask": "Убрать подзадачу",
+  "taskActionCancelTask": "Отказаться от задачи",
+  "taskActionReopen": "Вернуть в активные",
+  "taskActionDelete": "Удалить задачу",
+  "taskSaveError": "Не удалось сохранить задачу",
+  "taskNotFound": "Эта задача недоступна",
+  "taskNotFoundMessage": "Возможно, она удалена.",
+  "taskDiscardTitle": "Отменить изменения?",
+  "taskDiscardBody": "Изменения не сохранены.",
+  "taskKeepEditing": "Продолжить",
+  "taskDiscard": "Отменить",
+  "taskProblemNoTitle": "Сначала введите название",
+  "taskProblemTimeWithoutDate": "Укажите дату для этого времени",
+  "taskProblemRepeatWithoutDate": "Повторяющейся задаче нужна дата",
+  "taskProblemRepeatWithoutDays": "Выберите хотя бы один день недели",
+  "taskCompletedNext": "Готово. Следующая: {date}",
+  "taskSubtasksProgress": "{done}/{total}",
+  "taskCategoryDeleteBody": "«{name}» будет удалена. Задачи останутся, они просто потеряют эту категорию.",
+  "remindersTitle": "Напоминания",
+  "remindersNewAction": "Новое напоминание",
+  "remindersLoadError": "Не удалось загрузить напоминания.",
+  "remindersEmptyTitle": "Пока нет напоминаний",
+  "remindersEmptyMessage": "Добавьте напоминание или задайте его прямо в задаче.",
+  "remindersSectionUpcoming": "Ближайшие",
+  "remindersSectionOff": "Выключены или прошли",
+  "remindersPermNotifTitle": "Уведомления выключены",
+  "remindersPermNotifBody": "Без разрешения напоминания не появятся.",
+  "remindersPermNotifAction": "Разрешить",
+  "remindersPermExactTitle": "Точное время не разрешено",
+  "remindersPermExactBody": "Напоминания могут опаздывать на несколько минут. Разрешите «Будильники и напоминания» для StudyTrack в настройках телефона.",
+  "remindersPermExactAction": "Открыть настройки",
+  "remindersReliableTitle": "Как сделать напоминания надёжнее",
+  "remindersReliableBody": "Некоторые телефоны останавливают приложения в фоне. В настройках телефона разрешите StudyTrack работу без ограничений по батарее (на Samsung: Батарея → Ограничения в фоне → уберите StudyTrack из спящих приложений).",
+  "remindersTestAction": "Проверить уведомление",
+  "remindersTestTitle": "Проверка уведомления",
+  "remindersTestBody": "Если вы это читаете, уведомления работают.",
+  "reminderOff": "Выключено",
+  "reminderFinished": "Прошло",
+  "reminderTaskClosed": "Задача закрыта",
+  "reminderLinkedBadge": "Задача",
+  "reminderEditorNewTitle": "Новое напоминание",
+  "reminderEditorEditTitle": "Напоминание",
+  "reminderTitleHint": "О чём напомнить?",
+  "reminderEnabledLabel": "Включено",
+  "reminderDelete": "Удалить напоминание",
+  "reminderDeleteTitle": "Удалить напоминание?",
+  "reminderDeleteBody": "Оно будет удалено без возможности восстановления.",
+  "reminderSaveError": "Не удалось сохранить напоминание",
+  "reminderNotFound": "Это напоминание недоступно",
+  "reminderNotFoundMessage": "Возможно, оно удалено или относится к задаче.",
+  "reminderProblemNoTitle": "Укажите, о чём напомнить",
+  "taskRemindLabel": "Напоминание",
+  "taskRemindNone": "Без напоминания",
+  "taskRemindClear": "Убрать напоминание",
+  "taskRemindAtDue": "В срок",
+  "taskRemind10min": "За 10 минут",
+  "taskRemind1hour": "За час",
+  "taskRemind1day": "За день",
+  "taskHasReminderSemantics": "Есть напоминание",
+  "reminderNext": "Следующее: {when}",
+  "plannerTitle": "Планировщик",
+  "plannerModeDay": "День",
+  "plannerModeWeek": "Неделя",
+  "plannerModeMonth": "Месяц",
+  "plannerPrevious": "Назад",
+  "plannerNext": "Вперёд",
+  "plannerNothingPlanned": "На этот день ничего не запланировано.",
+  "plannerSectionTimed": "По времени",
+  "plannerSectionUntimed": "В течение дня",
+  "plannerSetTime": "Время",
+  "plannerClearSlot": "Убрать время",
+  "plannerOverlap": "Пересекается с другой задачей",
+  "taskDurationLabel": "Длительность",
+  "plannerDayPlan": "План: {day}",
+  "durationMinutes": "{minutes} мин",
+  "durationHours": "{hours} ч",
+  "durationHoursMinutes": "{hours} ч {minutes} мин",
+  "plannerTaskCount": "{count, plural, =0{Нет задач} one{{count} задача} few{{count} задачи} many{{count} задач} other{{count} задачи}}",
+  "journalSearchHint": "Поиск по дневнику",
+  "journalSearchClear": "Очистить поиск",
+  "journalCalendarTooltip": "Календарь",
+  "journalNewAction": "Новая запись",
+  "journalNewFree": "Свободная запись",
+  "journalNewFreeHint": "Пишите всё, что на уме",
+  "journalNewStructured": "Итоги дня",
+  "journalNewStructuredHint": "Семь коротких вопросов о вашем дне",
+  "journalEmptyTitle": "Записей пока нет",
+  "journalEmptyMessage": "Напишите свободную запись или ответьте на несколько вопросов о дне.",
+  "journalNoResultsTitle": "Ничего не найдено",
+  "journalNoResultsMessage": "Попробуйте другие слова.",
+  "journalLoadError": "Не удалось загрузить дневник.",
+  "journalEntryDeleted": "Запись удалена",
+  "journalRestoreBlocked": "Нельзя вернуть: на этот день уже есть итоги дня.",
+  "journalEditorNewFree": "Новая запись",
+  "journalEditorNewStructured": "Итоги дня",
+  "journalEditorEdit": "Запись",
+  "journalTitleHint": "Заголовок (необязательно)",
+  "journalBodyHint": "О чём думаете?",
+  "journalDateLabel": "Дата",
+  "journalTimeLabel": "Время",
+  "journalDeleteTooltip": "Удалить запись",
+  "journalStructuredExists": "На этот день уже есть итоги дня. Выберите другую дату.",
+  "journalNotFound": "Запись не найдена",
+  "journalNotFoundMessage": "Возможно, она была удалена.",
+  "journalStructuredIntro": "Отвечайте на что хотите. Любой вопрос можно пропустить.",
+  "journalQFeel": "Как я себя чувствую?",
+  "journalQEnergy": "Какой у меня уровень энергии?",
+  "journalQPlanToday": "Что хочу сделать сегодня?",
+  "journalQNews": "Что нового произошло?",
+  "journalQWentWell": "Что получилось хорошо?",
+  "journalQProud": "Чем горжусь?",
+  "journalQImprove": "Что хочу улучшить?",
+  "journalScaleFeelLow": "Плохо",
+  "journalScaleFeelHigh": "Отлично",
+  "journalScaleEnergyLow": "Нет сил",
+  "journalScaleEnergyHigh": "Полно сил",
+  "journalScaleNoteHint": "Заметка (необязательно)",
+  "journalAnswerHint": "Можно пропустить",
+  "journalMoodShort": "Настроение {value}/5",
+  "@journalMoodShort": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "journalEnergyShort": "Энергия {value}/5",
+  "@journalEnergyShort": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "journalCalendarTitle": "Календарь дневника",
+  "journalCalendarToday": "Сегодня",
+  "journalMonthPrev": "Предыдущий месяц",
+  "journalMonthNext": "Следующий месяц",
+  "journalCalendarNoEntries": "В этот день записей нет",
+  "journalCalendarAdd": "Добавить запись на этот день",
+  "letterNoticeTitle": "Письмо себе",
+  "letterNoticeBody": "Ваше письмо готово: можно прочитать.",
+  "menuLetters": "Письмо себе",
+  "lettersEmptyTitle": "Писем пока нет",
+  "lettersEmptyMessage": "Напишите себе в будущее. Письмо останется закрытым до выбранного времени.",
+  "lettersWrite": "Написать письмо",
+  "lettersSectionSealed": "Ждут открытия",
+  "lettersSectionReady": "Можно прочитать",
+  "lettersSectionRead": "Прочитанные",
+  "lettersLoadError": "Не удалось загрузить письма.",
+  "letterOpensAt": "Откроется {when}",
+  "@letterOpensAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterReadyHint": "Нажмите, чтобы прочитать",
+  "letterWasRead": "Прочитано",
+  "letterUntitled": "Письмо без названия",
+  "letterComposeTitle": "Новое письмо",
+  "letterBodyHint": "Дорогой я...",
+  "letterOpenLabel": "Откроется",
+  "letterPresetWeek": "Через неделю",
+  "letterPresetMonth": "Через месяц",
+  "letterPresetThreeMonths": "Через 3 месяца",
+  "letterPresetYear": "Через год",
+  "letterTimeInPast": "Выберите время в будущем.",
+  "letterSeal": "Запечатать письмо",
+  "letterSealTitle": "Запечатать письмо?",
+  "letterSealBody": "Прочитать его до {when} будет нельзя. Удалить досрочно можно.",
+  "@letterSealBody": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterSealDisclaimer": "Это мягкая блокировка: письмо хранится на телефоне без шифрования, а время берётся с часов устройства.",
+  "letterSealed": "Письмо запечатано. Откроется {when}.",
+  "@letterSealed": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterLockedTitle": "Письмо ещё закрыто",
+  "letterLockedBody": "Оно откроется {when}. До тех пор текст скрыт.",
+  "@letterLockedBody": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterWritten": "Написано {when}",
+  "@letterWritten": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterDeleteTitle": "Удалить письмо?",
+  "letterDeleteBodySealed": "Вы так и не узнаете, что в нём было. Это нельзя отменить.",
+  "letterDeleteBodyOpened": "Письмо будет удалено навсегда.",
+  "letterDeleteTooltip": "Удалить письмо",
+  "letterDeleted": "Письмо удалено",
+  "letterNotFound": "Письмо не найдено",
+  "goalsTabGoals": "Цели",
+  "goalsTabAchievements": "Достижения",
+  "goalNewAction": "Новая цель",
+  "achievementNewAction": "Новое достижение",
+  "goalsEmptyTitle": "Целей пока нет",
+  "goalsEmptyMessage": "Добавьте цель и разбейте её на этапы.",
+  "goalsEmptyFilteredTitle": "Здесь целей нет",
+  "goalsEmptyFilteredMessage": "Попробуйте другой статус.",
+  "goalsLoadError": "Не удалось загрузить цели.",
+  "goalFilterAll": "Все",
+  "goalStatusActive": "Активна",
+  "goalStatusAchieved": "Достигнута",
+  "goalStatusPaused": "На паузе",
+  "goalStatusCancelled": "Отменена",
+  "goalHorizonShort": "Краткосрочная",
+  "goalHorizonMid": "Среднесрочная",
+  "goalHorizonLong": "Долгосрочная",
+  "goalSectionShort": "Краткосрочные цели",
+  "goalSectionMid": "Среднесрочные цели",
+  "goalSectionLong": "Долгосрочные цели",
+  "goalStepsProgress": "Этапы: {done}/{total}",
+  "@goalStepsProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "goalDeadlineDue": "Срок: {date}",
+  "@goalDeadlineDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "goalOverdue": "Просрочена",
+  "goalEditorNew": "Новая цель",
+  "goalEditorEdit": "Цель",
+  "goalTitleHint": "Чего вы хотите достичь?",
+  "goalDescriptionHint": "Описание (необязательно)",
+  "goalHorizonLabel": "Горизонт",
+  "goalDeadlineLabel": "Срок",
+  "goalNoDeadline": "Без срока",
+  "goalClearDeadline": "Убрать срок",
+  "goalStatusLabel": "Статус",
+  "goalMilestonesTitle": "Этапы",
+  "goalMilestoneAddHint": "Добавить этап",
+  "goalMilestoneAdd": "Добавить этап",
+  "goalMilestoneDelete": "Удалить этап",
+  "goalProgressLabel": "Прогресс",
+  "goalProgressManualHint": "Этапов нет: задайте прогресс вручную.",
+  "goalProgressBySteps": "Прогресс — доля выполненных этапов.",
+  "goalLinkedTasksTitle": "Связанные задачи",
+  "goalLinkedTasksNote": "Они показаны здесь, но на прогресс не влияют.",
+  "goalLinkTasks": "Привязать задачи",
+  "goalLinkTasksEmpty": "Нет открытых задач для привязки.",
+  "goalLinkTasksDone": "Готово",
+  "goalUnlinkTask": "Отвязать задачу",
+  "goalDeleted": "Цель удалена",
+  "goalDeleteTooltip": "Удалить цель",
+  "goalNotFound": "Цель не найдена",
+  "goalNotFoundMessage": "Возможно, она была удалена.",
+  "goalAchievedOffer": "Цель достигнута! Добавить в достижения?",
+  "goalAddAchievement": "Добавить",
+  "achievementAdded": "Добавлено в достижения",
+  "achievementsFeedTitle": "Что я уже сделал",
+  "achievementsEmptyTitle": "Пока пусто",
+  "achievementsEmptyMessage": "Добавьте достижение или выполните этап цели, и оно появится здесь.",
+  "achievementMilestoneLine": "Этап выполнен: {step}",
+  "@achievementMilestoneLine": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "achievementEditorNew": "Новое достижение",
+  "achievementEditorEdit": "Достижение",
+  "achievementTitleHint": "Что вы достигли?",
+  "achievementDescriptionHint": "Описание (необязательно)",
+  "achievementNoteHint": "Заметка для себя (необязательно)",
+  "achievementDateLabel": "Дата",
+  "achievementDeleted": "Достижение удалено",
+  "achievementDeleteTooltip": "Удалить достижение",
+  "achievementNotFound": "Достижение не найдено",
+  "achievementNotFoundMessage": "Возможно, оно было удалено.",
+  "menuTrash": "Корзина",
+  "trashLoadError": "Не удалось загрузить корзину.",
+  "trashEmptyTitle": "Корзина пуста",
+  "trashEmptyMessage": "{days, plural, one{Удалённое хранится здесь {days} день, потом стирается.} few{Удалённое хранится здесь {days} дня, потом стирается.} many{Удалённое хранится здесь {days} дней, потом стирается.} other{Удалённое хранится здесь {days} дня, потом стирается.}}",
+  "@trashEmptyMessage": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "trashHint": "{days, plural, one{Записи стираются сами через {days} день после удаления.} few{Записи стираются сами через {days} дня после удаления.} many{Записи стираются сами через {days} дней после удаления.} other{Записи стираются сами через {days} дня после удаления.}}",
+  "@trashHint": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "trashDaysLeft": "{days, plural, =0{скоро сотрётся} one{остался {days} день} few{осталось {days} дня} many{осталось {days} дней} other{осталось {days} дня}}",
+  "@trashDaysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "trashUntitled": "Без названия",
+  "trashKindNote": "Заметка",
+  "trashKindTask": "Задача",
+  "trashKindJournal": "Запись дневника",
+  "trashKindGoal": "Цель",
+  "trashKindAchievement": "Достижение",
+  "trashRestore": "Восстановить",
+  "trashDeleteForever": "Удалить навсегда",
+  "trashEmptyAction": "Очистить корзину",
+  "trashRestored": "Восстановлено",
+  "trashNotFound": "Этой записи уже нет.",
+  "trashDayTaken": "На этот день уже есть структурированная запись. Сначала удалите или измените её.",
+  "trashParentDeleted": "Сначала восстановите основную задачу.",
+  "trashDeletedForever": "Удалено навсегда",
+  "trashEmptied": "Корзина очищена",
+  "trashActionFailed": "Что-то пошло не так. Попробуйте ещё раз.",
+  "trashDeleteConfirmTitle": "Удалить навсегда?",
+  "trashDeleteConfirmBody": "Это нельзя отменить.",
+  "trashEmptyConfirmTitle": "Очистить корзину?",
+  "trashEmptyConfirmBody": "Всё, что лежит в корзине, будет стёрто навсегда. Это нельзя отменить.",
+  "analyticsLoadError": "Не удалось загрузить аналитику.",
+  "analyticsEmptyTitle": "Выберите, что хотите отслеживать",
+  "analyticsEmptyMessage": "Выберите показатели, которые важны вам. Их можно менять в любой момент.",
+  "analyticsChooseTrackers": "Выбрать показатели",
+  "analyticsWeeklyReview": "Недельный обзор",
+  "analyticsManage": "Показатели",
+  "trackersHint": "Включите то, что хотите отслеживать. При выключении история сохраняется.",
+  "trackerNewAction": "Новый показатель",
+  "trackerNewTitle": "Новый показатель",
+  "trackerEditTitle": "Изменить показатель",
+  "trackerNameLabel": "Название",
+  "trackerNameRequired": "Введите название.",
+  "trackerRangeInvalid": "Минимум не должен быть больше максимума.",
+  "trackerScaleInvalid": "Для шкалы нужны целые границы, от 2 до 10 делений, например 1 и 5.",
+  "trackerTypeNumber": "Число",
+  "trackerTypeScale": "Шкала",
+  "trackerTypeDuration": "Длительность",
+  "trackerTypeBoolean": "Да / нет",
+  "trackerTypeFixed": "Тип: {type}",
+  "@trackerTypeFixed": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "trackerUnitLabel": "Единица (необязательно)",
+  "trackerMinLabel": "Минимум",
+  "trackerMaxLabel": "Максимум",
+  "trackerDeleteAction": "Удалить показатель",
+  "trackerDeleteTitle": "Удалить показатель?",
+  "trackerDeleteBody": "Показатель и вся его история будут удалены. Это нельзя отменить.",
+  "trackerNotFound": "Показатель не найден",
+  "trackerNotFoundMessage": "Возможно, он был удалён.",
+  "trackerNameSleep": "Сон",
+  "trackerNameMood": "Настроение",
+  "trackerNameEnergy": "Энергия",
+  "trackerNameWater": "Вода",
+  "trackerNameActivity": "Физическая активность",
+  "trackerNameSocialMedia": "Время в соцсетях",
+  "trackerNameStudy": "Учёба",
+  "unitHours": "ч",
+  "unitGlasses": "стак.",
+  "unitHoursShort": "Часы",
+  "unitMinutesShort": "Минуты",
+  "answerYes": "Да",
+  "answerNo": "Нет",
+  "valueRange": "От {min} до {max}",
+  "@valueRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsValueInvalid": "Введите допустимое значение.",
+  "analyticsSaveFailed": "Не удалось сохранить. Попробуйте ещё раз.",
+  "analyticsDeleteEntry": "Удалить запись",
+  "analyticsAddEntry": "Добавить значение",
+  "analyticsEditEntry": "Изменить значение",
+  "analyticsNoEntryToday": "Сегодня не записано",
+  "analyticsWeekAverage": "В среднем за 7 дней: {value}",
+  "@analyticsWeekAverage": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsYesDays": "«Да» в {yes} из {total} записанных дней",
+  "@analyticsYesDays": {
+    "placeholders": {
+      "yes": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "analyticsChartSemantics": "График: {name}",
+  "@analyticsChartSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsSuggestion": "Из дневника: {name} — {value}. Добавить?",
+  "@analyticsSuggestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsSuggestionConfirm": "Добавить",
+  "periodWeek": "Неделя",
+  "periodMonth": "Месяц",
+  "periodPrevious": "Предыдущий период",
+  "periodNext": "Следующий период",
+  "analyticsHistory": "История",
+  "analyticsAddOtherDay": "За другой день",
+  "analyticsNoEntriesInPeriod": "За этот период записей нет.",
+  "analyticsCompareNone": "Для сравнения с прошлым периодом не хватает данных.",
+  "analyticsCompareSame": "Примерно так же, как в прошлом периоде.",
+  "analyticsCompareMore": "Среднее на {delta} больше, чем в прошлом периоде.",
+  "@analyticsCompareMore": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsCompareLess": "Среднее на {delta} меньше, чем в прошлом периоде.",
+  "@analyticsCompareLess": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsCompareYesMore": "Дней с «да» на {n} больше, чем в прошлом периоде.",
+  "@analyticsCompareYesMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "analyticsCompareYesLess": "Дней с «да» на {n} меньше, чем в прошлом периоде.",
+  "@analyticsCompareYesLess": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "analyticsStatAverage": "Среднее",
+  "analyticsStatMin": "Минимум",
+  "analyticsStatMax": "Максимум",
+  "analyticsStatEntries": "Дней с записью",
+  "analyticsStatYesDays": "Дней с «да»",
+  "reviewEmptyTitle": "Пока ничего нет",
+  "reviewEmptyMessage": "Здесь появятся записи за эту неделю, когда вы начнёте ими пользоваться.",
+  "reviewTrackersTitle": "Показатели",
+  "reviewTrackerAverage": "{name}: в среднем {value}",
+  "@reviewTrackerAverage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewTrackerDays": "{name}: {yes} из {total} дн.",
+  "@reviewTrackerDays": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "yes": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewTrackerNoData": "{name}: нет записей",
+  "@reviewTrackerNoData": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewTasksTitle": "Выполнено задач: {count}",
+  "@reviewTasksTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewMilestonesTitle": "Выполнено этапов целей: {count}",
+  "@reviewMilestonesTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewMilestoneLine": "{step} — {goal}",
+  "@reviewMilestoneLine": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewAchievementsTitle": "Достижения",
+  "reviewProudTitle": "Чем я горжусь",
+  "reviewImproveTitle": "Что хочу улучшить",
+  "reviewAndMore": "и ещё {n}",
+  "@reviewAndMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "homeLoadError": "Не удалось загрузить главный экран.",
+  "homeActionFailed": "Что-то пошло не так. Попробуйте ещё раз.",
+  "homeGreetingMorning": "Доброе утро",
+  "homeGreetingAfternoon": "Добрый день",
+  "homeGreetingEvening": "Добрый вечер",
+  "homeGreetingNight": "Доброй ночи",
+  "homeGreetingWithName": "{greeting}, {name}",
+  "@homeGreetingWithName": {
+    "placeholders": {
+      "greeting": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeOnboardingTitle": "С чего начнём?",
+  "homeOnboardingMessage": "Выберите один небольшой шаг. Всё хранится только на вашем устройстве.",
+  "homeOnboardTask": "Добавить задачу",
+  "homeOnboardTaskHint": "Что-то, что вы собираетесь сделать",
+  "homeOnboardJournal": "Записать в дневник",
+  "homeOnboardJournalHint": "Пару слов о вашем дне",
+  "homeOnboardGoal": "Поставить цель",
+  "homeOnboardGoalHint": "Чего вы хотите достичь",
+  "homeTodayTitle": "Сегодня",
+  "homeTodayCount": "{done} из {total}",
+  "@homeTodayCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTodayMore": "ещё {n}",
+  "@homeTodayMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTodayEmpty": "На сегодня ничего не запланировано.",
+  "homeTodayAllDone": "Всё, что было на сегодня, сделано.",
+  "homeAddTask": "Добавить задачу",
+  "homeTaskDone": "Отметить выполненной",
+  "homeNextReminder": "Ближайшее напоминание",
+  "homeQuickJournal": "Запись в дневник",
+  "homeQuickNote": "Заметка",
+  "homeQuickTask": "Задача",
+  "homeQuickTracker": "Показатель",
+  "homeStateTitle": "Как вы сегодня?",
+  "homeMood": "Настроение",
+  "homeEnergy": "Энергия",
+  "homeGoalsTitle": "Мои цели",
+  "homeGoalPercent": "{progress}%",
+  "@homeGoalPercent": {
+    "placeholders": {
+      "progress": {
+        "type": "int"
+      }
+    }
+  },
+  "homeAchievementTitle": "Недавнее достижение",
+  "settingsNameSection": "Ваше имя",
+  "settingsNameHint": "Необязательно",
+  "settingsNameHelp": "Показывается в приветствии на главном экране.",
+  "settingsDataSection": "Данные и приватность",
+  "dataExportTitle": "Сохранить резервную копию",
+  "dataExportSubtitle": "Файл можно отправить туда, куда вы выберете",
+  "dataRestoreTitle": "Восстановить из копии",
+  "dataRestoreSubtitle": "Заменит все данные на этом устройстве",
+  "dataDeleteTitle": "Удалить все данные",
+  "dataDeleteSubtitle": "Заметки, задачи, дневник, цели и всё остальное",
+  "dataExportWarnTitle": "Берегите файл копии",
+  "dataExportWarnBody": "В файле всё, что вы записали, включая дневник и письма себе, обычным текстом. Он не зашифрован: любой, у кого окажется файл, сможет его прочитать. Отправляйте его только туда, где ему доверяете.",
+  "dataContinue": "Продолжить",
+  "dataCancel": "Отмена",
+  "dataExportFailed": "Не удалось создать копию.",
+  "dataRestoreConfirmTitle": "Заменить текущие данные?",
+  "dataRestoreConfirmBody": "Копия от {date}: заметок {notes}, задач {tasks}, записей дневника {journal}, писем {letters}, целей {goals}. Всё, что сейчас на этом устройстве, будет заменено. Запечатанные письма останутся закрытыми до своего времени.",
+  "@dataRestoreConfirmBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "notes": {
+        "type": "int"
+      },
+      "tasks": {
+        "type": "int"
+      },
+      "journal": {
+        "type": "int"
+      },
+      "letters": {
+        "type": "int"
+      },
+      "goals": {
+        "type": "int"
+      }
+    }
+  },
+  "dataRestoreReplace": "Заменить",
+  "dataRestored": "Данные восстановлены.",
+  "dataRestoreFailed": "Не удалось восстановить. Ваши текущие данные не изменились.",
+  "dataProblemNotJson": "Этот файл не похож на резервную копию.",
+  "dataProblemNotBackup": "Это не резервная копия StudyTrack.",
+  "dataProblemUnsupported": "У этой копии неизвестный формат.",
+  "dataProblemNewer": "Копия сделана более новой версией приложения. Сначала обновите приложение.",
+  "dataProblemInvalid": "Файл копии повреждён.",
+  "dataDeleteConfirm1Title": "Удалить все данные?",
+  "dataDeleteConfirm1Body": "Будут стёрты заметки, задачи, напоминания, дневник, письма, цели, достижения, показатели и корзина. Язык, тема и имя останутся.",
+  "dataDeleteConfirm2Title": "Это нельзя отменить",
+  "dataDeleteConfirm2Body": "Если резервной копии нет, данные пропадут навсегда. Удалить всё?",
+  "dataDeleteKeep": "Оставить",
+  "dataDeleteAll": "Удалить всё",
+  "dataDeleted": "Все данные удалены.",
+  "notificationChannelName": "Напоминания",
+  "notificationChannelDescription": "Задачи, напоминания и письма себе"
+}

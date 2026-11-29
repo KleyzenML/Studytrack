@@ -1,0 +1,918 @@
+{
+  "@@locale": "en",
+  "appTitle": "StudyTrack",
+  "@appTitle": {
+    "description": "Application name"
+  },
+  "appSlogan": "Order in your mind. Order in your life.",
+  "@appSlogan": {
+    "description": "Application slogan"
+  },
+  "navHome": "Home",
+  "navJournal": "Journal",
+  "navNotes": "Notes",
+  "navTasks": "Tasks",
+  "navGoals": "Goals",
+  "@navHome": {
+    "description": "Bottom navigation label, keep it short"
+  },
+  "menuTooltip": "Menu",
+  "menuAnalytics": "Analytics",
+  "menuSettings": "Settings",
+  "placeholderTitle": "Coming soon",
+  "placeholderHome": "Your day at a glance will appear here.",
+  "placeholderJournal": "Your journal entries will appear here.",
+  "placeholderTasks": "Your tasks, reminders and plans will appear here.",
+  "placeholderGoals": "Your goals and achievements will appear here.",
+  "placeholderAnalytics": "Your personal analytics will appear here. You choose what to track.",
+  "@placeholderTitle": {
+    "description": "Temporary text on screens that are not built yet"
+  },
+  "settingsTitle": "Settings",
+  "settingsLanguageSection": "Language",
+  "settingsThemeSection": "Theme",
+  "languageSystem": "System default",
+  "languageRussian": "Русский",
+  "languageEnglish": "English",
+  "themeSystem": "System default",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "actionUndo": "Undo",
+  "actionCancel": "Cancel",
+  "actionSave": "Save",
+  "actionDelete": "Delete",
+  "actionRetry": "Retry",
+  "genericError": "Something went wrong. Please try again.",
+  "notesSearchHint": "Search notes",
+  "notesSearchClear": "Clear search",
+  "notesFilterTooltip": "Filters and sorting",
+  "notesFilterTitle": "Filters",
+  "notesSortSection": "Sort by",
+  "notesSortUpdated": "Last edited",
+  "notesSortCreated": "Date created",
+  "notesCategorySection": "Category",
+  "notesTagSection": "Tags",
+  "notesFilterAll": "All",
+  "notesClearFilters": "Clear filters",
+  "notesManageCategories": "Manage categories",
+  "notesEmptyTitle": "No notes yet",
+  "notesEmptyMessage": "Capture a thought in a couple of taps.",
+  "notesNewAction": "New note",
+  "notesNoResultsTitle": "Nothing found",
+  "notesNoResultsMessage": "Try another word or clear the filters.",
+  "notesLoadError": "Could not load your notes.",
+  "noteUntitled": "Untitled",
+  "notePin": "Pin note",
+  "noteUnpin": "Unpin note",
+  "noteDelete": "Delete note",
+  "noteDeleted": "Note deleted",
+  "noteTitleHint": "Title",
+  "noteContentHint": "Start writing…",
+  "noteCategoryNone": "No category",
+  "noteTagHint": "Add a tag",
+  "noteNotFound": "This note is not available",
+  "noteNotFoundMessage": "It may have been deleted.",
+  "noteSaveError": "Could not save the note",
+  "categorySheetTitle": "Categories",
+  "categoryNewHint": "New category",
+  "categoryAdd": "Add category",
+  "categoryRename": "Rename category",
+  "categoryDeleteTooltip": "Delete category",
+  "categoryDeleteTitle": "Delete category?",
+  "categoryDeleteBody": "“{name}” will be removed. Your notes stay, they just lose this category.",
+  "@categoryDeleteBody": {
+    "description": "Confirmation text when deleting a note category",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "actionDone": "Done",
+  "categoryNone": "No category",
+  "tasksTabActive": "Active",
+  "tasksTabDone": "Done",
+  "tasksTabCancelled": "Cancelled",
+  "tasksSectionOverdue": "Earlier",
+  "tasksSectionToday": "Today",
+  "tasksSectionUpcoming": "Upcoming",
+  "tasksSectionNoDate": "No date",
+  "tasksSectionDoneToday": "Done today",
+  "tasksMoveToToday": "Move to today",
+  "tasksAllCategories": "All",
+  "tasksManageCategories": "Categories",
+  "tasksNewAction": "New task",
+  "tasksLoadError": "Could not load your tasks.",
+  "tasksEmptyTitle": "No tasks yet",
+  "tasksEmptyMessage": "Write down what you want to get done.",
+  "tasksNoResultsTitle": "Nothing in this category",
+  "tasksNoResultsMessage": "Choose another category or show all tasks.",
+  "tasksShowAll": "Show all",
+  "tasksDoneEmptyTitle": "Nothing completed yet",
+  "tasksDoneEmptyMessage": "Completed tasks will be kept here.",
+  "tasksCancelledEmptyTitle": "No cancelled tasks",
+  "tasksCancelledEmptyMessage": "Tasks you decide not to do will appear here.",
+  "taskDoneTooltip": "Mark as done",
+  "taskReopenTooltip": "Return to active",
+  "taskCompleted": "Task completed",
+  "taskDeleted": "Task deleted",
+  "taskRepeatsSemantics": "Repeats",
+  "dueToday": "Today",
+  "dueTomorrow": "Tomorrow",
+  "dueYesterday": "Yesterday",
+  "priorityLow": "Low",
+  "priorityMedium": "Medium",
+  "priorityHigh": "High",
+  "weekdayMon": "Mon",
+  "weekdayTue": "Tue",
+  "weekdayWed": "Wed",
+  "weekdayThu": "Thu",
+  "weekdayFri": "Fri",
+  "weekdaySat": "Sat",
+  "weekdaySun": "Sun",
+  "repeatNone": "Does not repeat",
+  "repeatDaily": "Every day",
+  "repeatWeekly": "Every week",
+  "repeatMonthly": "Every month",
+  "repeatWeekdays": "On selected days",
+  "repeatExplanation": "The next task appears when you complete this one.",
+  "taskEditorNewTitle": "New task",
+  "taskEditorEditTitle": "Task",
+  "taskMoreActions": "More actions",
+  "taskTitleHint": "What needs to be done?",
+  "taskDescriptionHint": "Details (optional)",
+  "taskDueDateLabel": "Date",
+  "taskTimeLabel": "Time",
+  "taskNotSet": "Not set",
+  "taskClearDate": "Clear date",
+  "taskClearTime": "Clear time",
+  "taskRepeatLabel": "Repeat",
+  "taskCategoryLabel": "Category",
+  "taskPriorityLabel": "Priority",
+  "taskSubtasksLabel": "Subtasks",
+  "taskSubtaskHint": "Subtask",
+  "taskAddSubtask": "Add subtask",
+  "taskRemoveSubtask": "Remove subtask",
+  "taskActionCancelTask": "Cancel task",
+  "taskActionReopen": "Return to active",
+  "taskActionDelete": "Delete task",
+  "taskSaveError": "Could not save the task",
+  "taskNotFound": "This task is not available",
+  "taskNotFoundMessage": "It may have been deleted.",
+  "taskDiscardTitle": "Discard changes?",
+  "taskDiscardBody": "Your changes have not been saved.",
+  "taskKeepEditing": "Keep editing",
+  "taskDiscard": "Discard",
+  "taskProblemNoTitle": "Add a title first",
+  "taskProblemTimeWithoutDate": "Choose a date for the time",
+  "taskProblemRepeatWithoutDate": "A repeating task needs a date",
+  "taskProblemRepeatWithoutDays": "Choose at least one day of the week",
+  "taskCompletedNext": "Done. Next: {date}",
+  "@taskCompletedNext": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "taskSubtasksProgress": "{done}/{total}",
+  "@taskSubtasksProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "taskCategoryDeleteBody": "“{name}” will be removed. Your tasks stay, they just lose this category.",
+  "@taskCategoryDeleteBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "remindersTitle": "Reminders",
+  "remindersNewAction": "New reminder",
+  "remindersLoadError": "Could not load reminders.",
+  "remindersEmptyTitle": "No reminders yet",
+  "remindersEmptyMessage": "Add a reminder, or set one inside a task.",
+  "remindersSectionUpcoming": "Upcoming",
+  "remindersSectionOff": "Off or finished",
+  "remindersPermNotifTitle": "Notifications are off",
+  "remindersPermNotifBody": "Without permission, reminders will not appear.",
+  "remindersPermNotifAction": "Allow",
+  "remindersPermExactTitle": "Exact timing is not allowed",
+  "remindersPermExactBody": "Reminders may arrive a few minutes late. Allow “Alarms & reminders” for StudyTrack in system settings.",
+  "remindersPermExactAction": "Open settings",
+  "remindersReliableTitle": "Make reminders more reliable",
+  "remindersReliableBody": "Some phones stop apps in the background. In system settings, set StudyTrack battery usage to “Unrestricted” (on Samsung: Battery → Background usage limits → remove StudyTrack from sleeping apps).",
+  "remindersTestAction": "Send a test notification",
+  "remindersTestTitle": "Test notification",
+  "remindersTestBody": "If you can read this, notifications work.",
+  "reminderOff": "Off",
+  "reminderFinished": "Finished",
+  "reminderTaskClosed": "Task is closed",
+  "reminderLinkedBadge": "Task",
+  "reminderEditorNewTitle": "New reminder",
+  "reminderEditorEditTitle": "Reminder",
+  "reminderTitleHint": "What to remind about?",
+  "reminderEnabledLabel": "Enabled",
+  "reminderDelete": "Delete reminder",
+  "reminderDeleteTitle": "Delete this reminder?",
+  "reminderDeleteBody": "It will be removed permanently.",
+  "reminderSaveError": "Could not save the reminder",
+  "reminderNotFound": "This reminder is not available",
+  "reminderNotFoundMessage": "It may have been deleted, or it belongs to a task.",
+  "reminderProblemNoTitle": "Say what to remind about",
+  "taskRemindLabel": "Reminder",
+  "taskRemindNone": "No reminder",
+  "taskRemindClear": "Remove reminder",
+  "taskRemindAtDue": "At due time",
+  "taskRemind10min": "10 min before",
+  "taskRemind1hour": "1 hour before",
+  "taskRemind1day": "1 day before",
+  "taskHasReminderSemantics": "Has a reminder",
+  "reminderNext": "Next: {when}",
+  "@reminderNext": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "plannerTitle": "Planner",
+  "plannerModeDay": "Day",
+  "plannerModeWeek": "Week",
+  "plannerModeMonth": "Month",
+  "plannerPrevious": "Previous",
+  "plannerNext": "Next",
+  "plannerNothingPlanned": "Nothing planned for this day.",
+  "plannerSectionTimed": "Scheduled",
+  "plannerSectionUntimed": "Any time",
+  "plannerSetTime": "Set time",
+  "plannerClearSlot": "Remove time",
+  "plannerOverlap": "Overlaps with another task",
+  "taskDurationLabel": "Duration",
+  "plannerDayPlan": "Plan: {day}",
+  "@plannerDayPlan": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "durationMinutes": "{minutes} min",
+  "@durationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHours": "{hours} h",
+  "@durationHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHoursMinutes": "{hours} h {minutes} min",
+  "@durationHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "plannerTaskCount": "{count, plural, =0{No tasks} one{1 task} other{{count} tasks}}",
+  "@plannerTaskCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "journalSearchHint": "Search journal",
+  "journalSearchClear": "Clear search",
+  "journalCalendarTooltip": "Calendar",
+  "journalNewAction": "New entry",
+  "journalNewFree": "Free entry",
+  "journalNewFreeHint": "Write anything on your mind",
+  "journalNewStructured": "Daily check-in",
+  "journalNewStructuredHint": "Seven short questions about your day",
+  "journalEmptyTitle": "No entries yet",
+  "journalEmptyMessage": "Write a free entry or answer a few questions about your day.",
+  "journalNoResultsTitle": "Nothing found",
+  "journalNoResultsMessage": "Try different words.",
+  "journalLoadError": "Could not load the journal.",
+  "journalEntryDeleted": "Entry deleted",
+  "journalRestoreBlocked": "Cannot restore: there is already a daily check-in for that day.",
+  "journalEditorNewFree": "New entry",
+  "journalEditorNewStructured": "Daily check-in",
+  "journalEditorEdit": "Entry",
+  "journalTitleHint": "Title (optional)",
+  "journalBodyHint": "What is on your mind?",
+  "journalDateLabel": "Date",
+  "journalTimeLabel": "Time",
+  "journalDeleteTooltip": "Delete entry",
+  "journalStructuredExists": "There is already a daily check-in for this day. Pick another date.",
+  "journalNotFound": "Entry not found",
+  "journalNotFoundMessage": "It may have been deleted.",
+  "journalStructuredIntro": "Answer what you like. Any question can be skipped.",
+  "journalQFeel": "How do I feel?",
+  "journalQEnergy": "What is my energy level?",
+  "journalQPlanToday": "What do I want to do today?",
+  "journalQNews": "What is new?",
+  "journalQWentWell": "What went well?",
+  "journalQProud": "What am I proud of?",
+  "journalQImprove": "What do I want to improve?",
+  "journalScaleFeelLow": "Bad",
+  "journalScaleFeelHigh": "Great",
+  "journalScaleEnergyLow": "No energy",
+  "journalScaleEnergyHigh": "Full of energy",
+  "journalScaleNoteHint": "Add a note (optional)",
+  "journalAnswerHint": "You can skip this",
+  "journalMoodShort": "Mood {value}/5",
+  "@journalMoodShort": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "journalEnergyShort": "Energy {value}/5",
+  "@journalEnergyShort": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "journalCalendarTitle": "Journal calendar",
+  "journalCalendarToday": "Today",
+  "journalMonthPrev": "Previous month",
+  "journalMonthNext": "Next month",
+  "journalCalendarNoEntries": "No entries on this day",
+  "journalCalendarAdd": "Add entry for this day",
+  "letterNoticeTitle": "Letter to myself",
+  "letterNoticeBody": "Your letter is ready to read.",
+  "menuLetters": "Letter to myself",
+  "lettersEmptyTitle": "No letters yet",
+  "lettersEmptyMessage": "Write to your future self. The letter stays sealed until the time you choose.",
+  "lettersWrite": "Write a letter",
+  "lettersSectionSealed": "Sealed",
+  "lettersSectionReady": "Ready to read",
+  "lettersSectionRead": "Read",
+  "lettersLoadError": "Could not load letters.",
+  "letterOpensAt": "Opens {when}",
+  "@letterOpensAt": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterReadyHint": "Tap to read",
+  "letterWasRead": "Read",
+  "letterUntitled": "Untitled letter",
+  "letterComposeTitle": "New letter",
+  "letterBodyHint": "Dear me...",
+  "letterOpenLabel": "Opens",
+  "letterPresetWeek": "In a week",
+  "letterPresetMonth": "In a month",
+  "letterPresetThreeMonths": "In 3 months",
+  "letterPresetYear": "In a year",
+  "letterTimeInPast": "Pick a time in the future.",
+  "letterSeal": "Seal the letter",
+  "letterSealTitle": "Seal this letter?",
+  "letterSealBody": "You will not be able to read it until {when}. You can still delete it earlier.",
+  "@letterSealBody": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterSealDisclaimer": "This is a soft lock: the letter is stored on your phone unencrypted and the time comes from the device clock.",
+  "letterSealed": "Letter sealed. It opens {when}.",
+  "@letterSealed": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterLockedTitle": "Still sealed",
+  "letterLockedBody": "This letter opens {when}. Until then its text stays hidden.",
+  "@letterLockedBody": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterWritten": "Written {when}",
+  "@letterWritten": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "letterDeleteTitle": "Delete this letter?",
+  "letterDeleteBodySealed": "You will never find out what it said. This cannot be undone.",
+  "letterDeleteBodyOpened": "The letter will be deleted permanently.",
+  "letterDeleteTooltip": "Delete letter",
+  "letterDeleted": "Letter deleted",
+  "letterNotFound": "Letter not found",
+  "goalsTabGoals": "Goals",
+  "goalsTabAchievements": "Achievements",
+  "goalNewAction": "New goal",
+  "achievementNewAction": "New achievement",
+  "goalsEmptyTitle": "No goals yet",
+  "goalsEmptyMessage": "Add a goal and break it into steps.",
+  "goalsEmptyFilteredTitle": "No goals here",
+  "goalsEmptyFilteredMessage": "Try another status filter.",
+  "goalsLoadError": "Could not load goals.",
+  "goalFilterAll": "All",
+  "goalStatusActive": "Active",
+  "goalStatusAchieved": "Achieved",
+  "goalStatusPaused": "Paused",
+  "goalStatusCancelled": "Cancelled",
+  "goalHorizonShort": "Short-term",
+  "goalHorizonMid": "Mid-term",
+  "goalHorizonLong": "Long-term",
+  "goalSectionShort": "Short-term goals",
+  "goalSectionMid": "Mid-term goals",
+  "goalSectionLong": "Long-term goals",
+  "goalStepsProgress": "Steps: {done}/{total}",
+  "@goalStepsProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "goalDeadlineDue": "Due {date}",
+  "@goalDeadlineDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "goalOverdue": "Overdue",
+  "goalEditorNew": "New goal",
+  "goalEditorEdit": "Goal",
+  "goalTitleHint": "What do you want to achieve?",
+  "goalDescriptionHint": "Description (optional)",
+  "goalHorizonLabel": "Horizon",
+  "goalDeadlineLabel": "Deadline",
+  "goalNoDeadline": "No deadline",
+  "goalClearDeadline": "Clear deadline",
+  "goalStatusLabel": "Status",
+  "goalMilestonesTitle": "Steps",
+  "goalMilestoneAddHint": "Add a step",
+  "goalMilestoneAdd": "Add step",
+  "goalMilestoneDelete": "Delete step",
+  "goalProgressLabel": "Progress",
+  "goalProgressManualHint": "No steps yet: set progress by hand.",
+  "goalProgressBySteps": "Progress is the share of completed steps.",
+  "goalLinkedTasksTitle": "Linked tasks",
+  "goalLinkedTasksNote": "They are shown here but do not change progress.",
+  "goalLinkTasks": "Link tasks",
+  "goalLinkTasksEmpty": "No open tasks to link.",
+  "goalLinkTasksDone": "Done",
+  "goalUnlinkTask": "Unlink task",
+  "goalDeleted": "Goal deleted",
+  "goalDeleteTooltip": "Delete goal",
+  "goalNotFound": "Goal not found",
+  "goalNotFoundMessage": "It may have been deleted.",
+  "goalAchievedOffer": "Goal achieved! Add it to achievements?",
+  "goalAddAchievement": "Add",
+  "achievementAdded": "Added to achievements",
+  "achievementsFeedTitle": "What I have already done",
+  "achievementsEmptyTitle": "Nothing here yet",
+  "achievementsEmptyMessage": "Add an achievement or complete a goal step, and it will appear here.",
+  "achievementMilestoneLine": "Step done: {step}",
+  "@achievementMilestoneLine": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "achievementEditorNew": "New achievement",
+  "achievementEditorEdit": "Achievement",
+  "achievementTitleHint": "What did you achieve?",
+  "achievementDescriptionHint": "Description (optional)",
+  "achievementNoteHint": "Note to yourself (optional)",
+  "achievementDateLabel": "Date",
+  "achievementDeleted": "Achievement deleted",
+  "achievementDeleteTooltip": "Delete achievement",
+  "achievementNotFound": "Achievement not found",
+  "achievementNotFoundMessage": "It may have been deleted.",
+  "menuTrash": "Trash",
+  "trashLoadError": "Could not load the trash.",
+  "trashEmptyTitle": "Trash is empty",
+  "trashEmptyMessage": "{days, plural, one{Deleted items stay here for {days} day, then they are erased.} other{Deleted items stay here for {days} days, then they are erased.}}",
+  "@trashEmptyMessage": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "trashHint": "{days, plural, one{Items are erased automatically {days} day after deletion.} other{Items are erased automatically {days} days after deletion.}}",
+  "@trashHint": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "trashDaysLeft": "{days, plural, =0{erased soon} one{{days} day left} other{{days} days left}}",
+  "@trashDaysLeft": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "trashUntitled": "Untitled",
+  "trashKindNote": "Note",
+  "trashKindTask": "Task",
+  "trashKindJournal": "Journal entry",
+  "trashKindGoal": "Goal",
+  "trashKindAchievement": "Achievement",
+  "trashRestore": "Restore",
+  "trashDeleteForever": "Delete forever",
+  "trashEmptyAction": "Empty trash",
+  "trashRestored": "Restored",
+  "trashNotFound": "This item is already gone.",
+  "trashDayTaken": "There is already a structured entry for that day. Delete or edit it first.",
+  "trashParentDeleted": "Restore the main task first.",
+  "trashDeletedForever": "Deleted forever",
+  "trashEmptied": "Trash emptied",
+  "trashActionFailed": "Something went wrong. Please try again.",
+  "trashDeleteConfirmTitle": "Delete forever?",
+  "trashDeleteConfirmBody": "This cannot be undone.",
+  "trashEmptyConfirmTitle": "Empty the trash?",
+  "trashEmptyConfirmBody": "Everything in the trash will be erased forever. This cannot be undone.",
+  "analyticsLoadError": "Could not load analytics.",
+  "analyticsEmptyTitle": "Choose what you want to track",
+  "analyticsEmptyMessage": "Pick the indicators that matter to you. You can change them at any time.",
+  "analyticsChooseTrackers": "Choose indicators",
+  "analyticsWeeklyReview": "Weekly review",
+  "analyticsManage": "Indicators",
+  "trackersHint": "Turn on what you want to track. Turning one off keeps its history.",
+  "trackerNewAction": "New indicator",
+  "trackerNewTitle": "New indicator",
+  "trackerEditTitle": "Edit indicator",
+  "trackerNameLabel": "Name",
+  "trackerNameRequired": "Enter a name.",
+  "trackerRangeInvalid": "The minimum must not be greater than the maximum.",
+  "trackerScaleInvalid": "A scale needs whole-number limits with 2 to 10 steps, for example 1 and 5.",
+  "trackerTypeNumber": "Number",
+  "trackerTypeScale": "Scale",
+  "trackerTypeDuration": "Duration",
+  "trackerTypeBoolean": "Yes / no",
+  "trackerTypeFixed": "Type: {type}",
+  "@trackerTypeFixed": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "trackerUnitLabel": "Unit (optional)",
+  "trackerMinLabel": "Minimum",
+  "trackerMaxLabel": "Maximum",
+  "trackerDeleteAction": "Delete indicator",
+  "trackerDeleteTitle": "Delete indicator?",
+  "trackerDeleteBody": "The indicator and all its history will be deleted. This cannot be undone.",
+  "trackerNotFound": "Indicator not found",
+  "trackerNotFoundMessage": "It may have been deleted.",
+  "trackerNameSleep": "Sleep",
+  "trackerNameMood": "Mood",
+  "trackerNameEnergy": "Energy",
+  "trackerNameWater": "Water",
+  "trackerNameActivity": "Physical activity",
+  "trackerNameSocialMedia": "Social media time",
+  "trackerNameStudy": "Study",
+  "unitHours": "h",
+  "unitGlasses": "glasses",
+  "unitHoursShort": "Hours",
+  "unitMinutesShort": "Minutes",
+  "answerYes": "Yes",
+  "answerNo": "No",
+  "valueRange": "From {min} to {max}",
+  "@valueRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsValueInvalid": "Enter a valid value.",
+  "analyticsSaveFailed": "Could not save. Please try again.",
+  "analyticsDeleteEntry": "Delete entry",
+  "analyticsAddEntry": "Add value",
+  "analyticsEditEntry": "Change value",
+  "analyticsNoEntryToday": "Not recorded today",
+  "analyticsWeekAverage": "Average over 7 days: {value}",
+  "@analyticsWeekAverage": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsYesDays": "Yes on {yes} of {total} logged days",
+  "@analyticsYesDays": {
+    "placeholders": {
+      "yes": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "analyticsChartSemantics": "Chart: {name}",
+  "@analyticsChartSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsSuggestion": "From your journal: {name} {value}. Add it?",
+  "@analyticsSuggestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsSuggestionConfirm": "Add",
+  "periodWeek": "Week",
+  "periodMonth": "Month",
+  "periodPrevious": "Previous period",
+  "periodNext": "Next period",
+  "analyticsHistory": "History",
+  "analyticsAddOtherDay": "Other day",
+  "analyticsNoEntriesInPeriod": "No entries in this period.",
+  "analyticsCompareNone": "Not enough data to compare with the previous period.",
+  "analyticsCompareSame": "About the same as in the previous period.",
+  "analyticsCompareMore": "The average is {delta} higher than in the previous period.",
+  "@analyticsCompareMore": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsCompareLess": "The average is {delta} lower than in the previous period.",
+  "@analyticsCompareLess": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "analyticsCompareYesMore": "{n} more days with “yes” than in the previous period.",
+  "@analyticsCompareYesMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "analyticsCompareYesLess": "{n} fewer days with “yes” than in the previous period.",
+  "@analyticsCompareYesLess": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "analyticsStatAverage": "Average",
+  "analyticsStatMin": "Minimum",
+  "analyticsStatMax": "Maximum",
+  "analyticsStatEntries": "Days logged",
+  "analyticsStatYesDays": "Days with “yes”",
+  "reviewEmptyTitle": "Nothing here yet",
+  "reviewEmptyMessage": "Entries for this week will appear here as you use the app.",
+  "reviewTrackersTitle": "Indicators",
+  "reviewTrackerAverage": "{name}: average {value}",
+  "@reviewTrackerAverage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewTrackerDays": "{name}: {yes} of {total} days",
+  "@reviewTrackerDays": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "yes": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewTrackerNoData": "{name}: no entries",
+  "@reviewTrackerNoData": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewTasksTitle": "Tasks completed: {count}",
+  "@reviewTasksTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewMilestonesTitle": "Goal steps completed: {count}",
+  "@reviewMilestonesTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewMilestoneLine": "{step} — {goal}",
+  "@reviewMilestoneLine": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      },
+      "goal": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewAchievementsTitle": "Achievements",
+  "reviewProudTitle": "What I am proud of",
+  "reviewImproveTitle": "What I want to improve",
+  "reviewAndMore": "and {n} more",
+  "@reviewAndMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "homeLoadError": "Could not load the home screen.",
+  "homeActionFailed": "Something went wrong. Please try again.",
+  "homeGreetingMorning": "Good morning",
+  "homeGreetingAfternoon": "Good afternoon",
+  "homeGreetingEvening": "Good evening",
+  "homeGreetingNight": "Good night",
+  "homeGreetingWithName": "{greeting}, {name}",
+  "@homeGreetingWithName": {
+    "placeholders": {
+      "greeting": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeOnboardingTitle": "Where shall we start?",
+  "homeOnboardingMessage": "Pick one small step. Everything stays on your device.",
+  "homeOnboardTask": "Add a task",
+  "homeOnboardTaskHint": "Something you plan to do",
+  "homeOnboardJournal": "Write in the journal",
+  "homeOnboardJournalHint": "A few words about your day",
+  "homeOnboardGoal": "Set a goal",
+  "homeOnboardGoalHint": "Something you want to achieve",
+  "homeTodayTitle": "Today",
+  "homeTodayCount": "{done} of {total}",
+  "@homeTodayCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTodayMore": "+ {n} more",
+  "@homeTodayMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTodayEmpty": "Nothing planned for today.",
+  "homeTodayAllDone": "Everything planned for today is done.",
+  "homeAddTask": "Add a task",
+  "homeTaskDone": "Mark as done",
+  "homeNextReminder": "Next reminder",
+  "homeQuickJournal": "Journal entry",
+  "homeQuickNote": "Note",
+  "homeQuickTask": "Task",
+  "homeQuickTracker": "Indicator",
+  "homeStateTitle": "How are you today?",
+  "homeMood": "Mood",
+  "homeEnergy": "Energy",
+  "homeGoalsTitle": "My goals",
+  "homeGoalPercent": "{progress}%",
+  "@homeGoalPercent": {
+    "placeholders": {
+      "progress": {
+        "type": "int"
+      }
+    }
+  },
+  "homeAchievementTitle": "Recent achievement",
+  "settingsNameSection": "Your name",
+  "settingsNameHint": "Optional",
+  "settingsNameHelp": "Shown in the greeting on the home screen.",
+  "settingsDataSection": "Data and privacy",
+  "dataExportTitle": "Save a backup",
+  "dataExportSubtitle": "Send a file to a place you choose",
+  "dataRestoreTitle": "Restore from a backup",
+  "dataRestoreSubtitle": "Replaces everything on this device",
+  "dataDeleteTitle": "Delete all data",
+  "dataDeleteSubtitle": "Notes, tasks, journal, goals and the rest",
+  "dataExportWarnTitle": "Keep the backup file safe",
+  "dataExportWarnBody": "The file contains everything you wrote, including your journal and letters to yourself, as plain text. It is not encrypted. Anyone who gets the file can read it, so send it only to a place you trust.",
+  "dataContinue": "Continue",
+  "dataCancel": "Cancel",
+  "dataExportFailed": "Could not create the backup.",
+  "dataRestoreConfirmTitle": "Replace current data?",
+  "dataRestoreConfirmBody": "Backup from {date}: notes {notes}, tasks {tasks}, journal entries {journal}, letters {letters}, goals {goals}. Everything now on this device will be replaced. Sealed letters stay sealed until their time.",
+  "@dataRestoreConfirmBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "notes": {
+        "type": "int"
+      },
+      "tasks": {
+        "type": "int"
+      },
+      "journal": {
+        "type": "int"
+      },
+      "letters": {
+        "type": "int"
+      },
+      "goals": {
+        "type": "int"
+      }
+    }
+  },
+  "dataRestoreReplace": "Replace",
+  "dataRestored": "Data restored.",
+  "dataRestoreFailed": "Could not restore. Your current data was not changed.",
+  "dataProblemNotJson": "This file is not a backup.",
+  "dataProblemNotBackup": "This is not a StudyTrack backup.",
+  "dataProblemUnsupported": "This backup has an unknown format.",
+  "dataProblemNewer": "This backup was made by a newer version of the app. Update the app first.",
+  "dataProblemInvalid": "The backup file is damaged.",
+  "dataDeleteConfirm1Title": "Delete all data?",
+  "dataDeleteConfirm1Body": "Notes, tasks, reminders, journal, letters, goals, achievements, indicators and the trash will be erased. Language, theme and name stay.",
+  "dataDeleteConfirm2Title": "This cannot be undone",
+  "dataDeleteConfirm2Body": "If you have no backup, the data will be gone for good. Delete everything?",
+  "dataDeleteKeep": "Keep data",
+  "dataDeleteAll": "Delete everything",
+  "dataDeleted": "All data deleted.",
+  "notificationChannelName": "Reminders",
+  "notificationChannelDescription": "Tasks, reminders and letters to yourself"
+}
