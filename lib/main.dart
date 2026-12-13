@@ -15,6 +15,7 @@ import 'package:studytrack/core/notifications/notification_scheduler.dart';
 import 'package:studytrack/core/notifications/notice_source.dart';
 import 'package:studytrack/core/notifications/notification_providers.dart';
 import 'package:studytrack/core/notifications/notification_taps.dart';
+import 'package:studytrack/core/notifications/windows_notification_scheduler.dart';
 import 'package:studytrack/core/platform/desktop_platform.dart';
 import 'package:studytrack/features/analytics/data/analytics_repository_impl.dart';
 import 'package:studytrack/features/home/presentation/home_providers.dart';
@@ -81,11 +82,13 @@ Future<void> main() async {
   // Уведомления: инициализируем до первого кадра, чтобы не пропустить
   // нажатие, которым запустили приложение. Сбой не мешает запуску.
   final taps = NotificationTaps();
-  // В браузере и на компьютере запланированных уведомлений нет:
-  // подставляем пустую реализацию.
-  final NotificationScheduler scheduler = hasNoScheduledNotifications
-      ? const NoopNotificationScheduler()
-      : LocalNotificationScheduler();
+  // Браузер, macOS и Linux: уведомлений нет (пустая реализация).
+  // Windows: свои таймеры, пока приложение запущено. Телефон: система.
+  final NotificationScheduler scheduler = isWindowsPlatform
+      ? WindowsNotificationScheduler()
+      : hasNoNotifications
+          ? const NoopNotificationScheduler()
+          : LocalNotificationScheduler();
   try {
     await scheduler.init(onOpen: taps.add);
   } catch (error) {

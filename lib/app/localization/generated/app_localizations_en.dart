@@ -1785,4 +1785,12 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get remindersWebNoteBody =>
       'This version cannot show pop-up notifications while the app is closed. Open the app to see what is due.';
+
+  @override
+  String get remindersWinNoteTitle =>
+      'Notifications arrive while the app is running';
+
+  @override
+  String get remindersWinNoteBody =>
+      'Minimize the window instead of closing it and reminders keep arriving. If the program is closed, there are no notifications.';
 }

@@ -1794,4 +1794,12 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get remindersWebNoteBody =>
       'В этой версии нельзя показывать всплывающие уведомления, когда приложение закрыто. Откройте приложение, чтобы увидеть, что нужно сделать.';
+
+  @override
+  String get remindersWinNoteTitle =>
+      'Уведомления приходят, пока приложение запущено';
+
+  @override
+  String get remindersWinNoteBody =>
+      'Закройте окно не полностью, а только сверните его: тогда напоминания продолжат приходить. Если программа закрыта, уведомлений не будет.';
 }

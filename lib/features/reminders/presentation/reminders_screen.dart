@@ -178,11 +178,17 @@ class _RemindersScreenState extends ConsumerState<RemindersScreen>
               96,
             ),
             children: [
-              if (hasNoScheduledNotifications)
+              if (hasNoNotifications)
                 _InfoCard(
                   key: const Key('web_reminders_note'),
                   title: l10n.remindersWebNoteTitle,
                   body: l10n.remindersWebNoteBody,
+                ),
+              if (notificationsOnlyWhileOpen)
+                _InfoCard(
+                  key: const Key('win_reminders_note'),
+                  title: l10n.remindersWinNoteTitle,
+                  body: l10n.remindersWinNoteBody,
                 ),
               if (status != null && !status.notificationsAllowed)
                 _PermissionCard(

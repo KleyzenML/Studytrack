@@ -916,5 +916,7 @@
   "notificationChannelName": "Reminders",
   "notificationChannelDescription": "Tasks, reminders and letters to yourself",
   "remindersWebNoteTitle": "Reminders work inside the app",
-  "remindersWebNoteBody": "This version cannot show pop-up notifications while the app is closed. Open the app to see what is due."
+  "remindersWebNoteBody": "This version cannot show pop-up notifications while the app is closed. Open the app to see what is due.",
+  "remindersWinNoteTitle": "Notifications arrive while the app is running",
+  "remindersWinNoteBody": "Minimize the window instead of closing it and reminders keep arriving. If the program is closed, there are no notifications."
 }

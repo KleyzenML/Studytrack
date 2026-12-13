@@ -3332,6 +3332,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This version cannot show pop-up notifications while the app is closed. Open the app to see what is due.'**
   String get remindersWebNoteBody;
+
+  /// No description provided for @remindersWinNoteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications arrive while the app is running'**
+  String get remindersWinNoteTitle;
+
+  /// No description provided for @remindersWinNoteBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Minimize the window instead of closing it and reminders keep arriving. If the program is closed, there are no notifications.'**
+  String get remindersWinNoteBody;
 }
 
 class _AppLocalizationsDelegate

@@ -15,5 +15,12 @@ bool get isDesktopPlatform {
   }
 }
 
-/// Там, где приложение не умеет показывать уведомления в закрытом виде.
-bool get hasNoScheduledNotifications => kIsWeb || isDesktopPlatform;
+bool get isWindowsPlatform =>
+    !kIsWeb && defaultTargetPlatform == TargetPlatform.windows;
+
+/// Совсем без уведомлений: браузер, macOS, Linux.
+bool get hasNoNotifications =>
+    kIsWeb || (isDesktopPlatform && !isWindowsPlatform);
+
+/// Уведомления есть, но только пока приложение запущено (Windows).
+bool get notificationsOnlyWhileOpen => isWindowsPlatform;
