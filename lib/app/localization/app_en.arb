@@ -914,5 +914,7 @@
   "dataDeleteAll": "Delete everything",
   "dataDeleted": "All data deleted.",
   "notificationChannelName": "Reminders",
-  "notificationChannelDescription": "Tasks, reminders and letters to yourself"
+  "notificationChannelDescription": "Tasks, reminders and letters to yourself",
+  "remindersWebNoteTitle": "Reminders work inside the app",
+  "remindersWebNoteBody": "The web version cannot show pop-up notifications while it is closed. Open the app to see what is due."
 }

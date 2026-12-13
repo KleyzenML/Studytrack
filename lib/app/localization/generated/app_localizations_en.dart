@@ -1778,4 +1778,11 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get notificationChannelDescription =>
       'Tasks, reminders and letters to yourself';
+
+  @override
+  String get remindersWebNoteTitle => 'Reminders work inside the app';
+
+  @override
+  String get remindersWebNoteBody =>
+      'The web version cannot show pop-up notifications while it is closed. Open the app to see what is due.';
 }

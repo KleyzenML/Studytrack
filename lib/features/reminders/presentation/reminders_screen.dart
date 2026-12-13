@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -177,6 +178,12 @@ class _RemindersScreenState extends ConsumerState<RemindersScreen>
               96,
             ),
             children: [
+              if (kIsWeb)
+                _InfoCard(
+                  key: const Key('web_reminders_note'),
+                  title: l10n.remindersWebNoteTitle,
+                  body: l10n.remindersWebNoteBody,
+                ),
               if (status != null && !status.notificationsAllowed)
                 _PermissionCard(
                   key: const Key('perm_notifications'),
@@ -259,6 +266,44 @@ class _SectionTitle extends StatelessWidget {
           text,
           style: theme.textTheme.labelLarge?.copyWith(
             color: theme.colorScheme.onSurfaceVariant,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Пояснение без кнопки: например, что в веб-версии нет уведомлений.
+class _InfoCard extends StatelessWidget {
+  const _InfoCard({required this.title, required this.body, super.key});
+
+  final String title;
+  final String body;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: StSpacing.md),
+      child: Card(
+        color: theme.colorScheme.secondaryContainer,
+        child: Padding(
+          padding: const EdgeInsets.all(StSpacing.lg),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                title,
+                style: theme.textTheme.titleSmall?.copyWith(
+                  color: theme.colorScheme.onSecondaryContainer,
+                ),
+              ),
+              const SizedBox(height: StSpacing.xs),
+              Text(
+                body,
+                style: TextStyle(color: theme.colorScheme.onSecondaryContainer),
+              ),
+            ],
           ),
         ),
       ),

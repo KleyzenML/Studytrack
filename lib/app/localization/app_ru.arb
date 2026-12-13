@@ -825,5 +825,7 @@
   "dataDeleteAll": "Удалить всё",
   "dataDeleted": "Все данные удалены.",
   "notificationChannelName": "Напоминания",
-  "notificationChannelDescription": "Задачи, напоминания и письма себе"
+  "notificationChannelDescription": "Задачи, напоминания и письма себе",
+  "remindersWebNoteTitle": "Напоминания работают внутри приложения",
+  "remindersWebNoteBody": "Веб-версия не умеет показывать всплывающие уведомления, когда она закрыта. Откройте приложение, чтобы увидеть, что нужно сделать."
 }

@@ -3320,6 +3320,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Tasks, reminders and letters to yourself'**
   String get notificationChannelDescription;
+
+  /// No description provided for @remindersWebNoteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Reminders work inside the app'**
+  String get remindersWebNoteTitle;
+
+  /// No description provided for @remindersWebNoteBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The web version cannot show pop-up notifications while it is closed. Open the app to see what is due.'**
+  String get remindersWebNoteBody;
 }
 
 class _AppLocalizationsDelegate

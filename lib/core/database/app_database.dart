@@ -38,7 +38,18 @@ class AppDatabase extends _$AppDatabase {
   AppDatabase(super.executor);
 
   /// Боевая база: файл во внутреннем хранилище приложения.
-  factory AppDatabase.open() => AppDatabase(driftDatabase(name: 'studytrack'));
+  /// Боевая база. На телефоне — файл во внутреннем хранилище приложения,
+  /// в браузере — SQLite (WebAssembly) в хранилище сайта. Два файла для веба
+  /// лежат в папке web/: sqlite3.wasm и drift_worker.js.
+  factory AppDatabase.open() => AppDatabase(
+        driftDatabase(
+          name: 'studytrack',
+          web: DriftWebOptions(
+            sqlite3Wasm: Uri.parse('sqlite3.wasm'),
+            driftWorker: Uri.parse('drift_worker.js'),
+          ),
+        ),
+      );
 
   /// Версия схемы. Увеличивается при каждом изменении таблиц, и для
   /// каждого изменения пишется шаг миграции + тест.

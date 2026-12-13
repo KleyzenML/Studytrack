@@ -1787,4 +1787,11 @@ class AppLocalizationsRu extends AppLocalizations {
   @override
   String get notificationChannelDescription =>
       'Задачи, напоминания и письма себе';
+
+  @override
+  String get remindersWebNoteTitle => 'Напоминания работают внутри приложения';
+
+  @override
+  String get remindersWebNoteBody =>
+      'Веб-версия не умеет показывать всплывающие уведомления, когда она закрыта. Откройте приложение, чтобы увидеть, что нужно сделать.';
 }

@@ -1,3 +1,4 @@
+import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -5,11 +6,13 @@ import 'package:studytrack/app/app.dart';
 import 'package:studytrack/app/home_wiring.dart';
 import 'package:studytrack/app/notice_wiring.dart';
 import 'package:studytrack/core/backup/backup_providers.dart';
-import 'package:studytrack/core/backup/platform_backup_files.dart';
+import 'package:studytrack/core/backup/backup_files_factory.dart';
 import 'package:studytrack/core/constants/retention.dart';
 import 'package:studytrack/core/database/app_database.dart';
 import 'package:studytrack/core/database/database_provider.dart';
 import 'package:studytrack/core/notifications/local_notification_scheduler.dart';
+import 'package:studytrack/core/notifications/noop_notification_scheduler.dart';
+import 'package:studytrack/core/notifications/notification_scheduler.dart';
 import 'package:studytrack/core/notifications/notice_source.dart';
 import 'package:studytrack/core/notifications/notification_providers.dart';
 import 'package:studytrack/core/notifications/notification_taps.dart';
@@ -78,7 +81,9 @@ Future<void> main() async {
   // Уведомления: инициализируем до первого кадра, чтобы не пропустить
   // нажатие, которым запустили приложение. Сбой не мешает запуску.
   final taps = NotificationTaps();
-  final scheduler = LocalNotificationScheduler();
+  // В браузере уведомлений нет: подставляем пустую реализацию.
+  final NotificationScheduler scheduler =
+      kIsWeb ? const NoopNotificationScheduler() : LocalNotificationScheduler();
   try {
     await scheduler.init(onOpen: taps.add);
   } catch (error) {
@@ -89,7 +94,7 @@ Future<void> main() async {
     ProviderScope(
       overrides: [
         databaseProvider.overrideWithValue(database),
-        backupFilesProvider.overrideWithValue(const PlatformBackupFiles()),
+        backupFilesProvider.overrideWithValue(createPlatformBackupFiles()),
         initialPreferencesProvider.overrideWithValue(preferences),
         notificationSchedulerProvider.overrideWithValue(scheduler),
         notificationTapsProvider.overrideWithValue(taps),
