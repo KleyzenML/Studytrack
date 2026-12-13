@@ -3330,7 +3330,7 @@ abstract class AppLocalizations {
   /// No description provided for @remindersWebNoteBody.
   ///
   /// In en, this message translates to:
-  /// **'The web version cannot show pop-up notifications while it is closed. Open the app to see what is due.'**
+  /// **'This version cannot show pop-up notifications while the app is closed. Open the app to see what is due.'**
   String get remindersWebNoteBody;
 }
 

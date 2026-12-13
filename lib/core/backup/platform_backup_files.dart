@@ -1,11 +1,13 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
 import 'package:studytrack/core/backup/backup_files.dart';
+import 'package:studytrack/core/platform/desktop_platform.dart';
 
 /// Файл копии нельзя читать целиком, если он безумно большой: настоящая
 /// копия — это текст на сотни килобайт.
@@ -21,6 +23,10 @@ class PlatformBackupFiles implements BackupFiles {
     required String json,
     required String fileName,
   }) async {
+    if (isDesktopPlatform) {
+      await _saveOnDesktop(json: json, fileName: fileName);
+      return;
+    }
     final dir = await getTemporaryDirectory();
     await _deleteOldCopies(dir);
     final file = File('${dir.path}/$fileName');
@@ -33,6 +39,26 @@ class PlatformBackupFiles implements BackupFiles {
     );
     // Файл остаётся во временной папке приложения до следующей копии:
     // получатель мог ещё не успеть его забрать.
+  }
+
+  /// На компьютере меню «Поделиться» неудобно: открываем обычное окно
+  /// «Сохранить как…» и пишем файл туда, куда выбрал пользователь.
+  Future<void> _saveOnDesktop({
+    required String json,
+    required String fileName,
+  }) async {
+    final bytes = Uint8List.fromList(utf8.encode(json));
+    final target = await FilePicker.saveFile(
+      dialogTitle: fileName,
+      fileName: fileName,
+      bytes: bytes,
+    );
+    if (target == null) return;
+    // Часть версий плагина сама файл не пишет, только возвращает путь.
+    // Записываем сами: те же байты поверх тех же байтов безвредны.
+    final raw =
+        target.scheme == 'file' ? target.toFilePath() : Uri.decodeFull(target.toString());
+    await File(raw).writeAsBytes(bytes, flush: true);
   }
 
   /// Старые копии во временной папке не копим.

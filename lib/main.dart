@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -16,6 +15,7 @@ import 'package:studytrack/core/notifications/notification_scheduler.dart';
 import 'package:studytrack/core/notifications/notice_source.dart';
 import 'package:studytrack/core/notifications/notification_providers.dart';
 import 'package:studytrack/core/notifications/notification_taps.dart';
+import 'package:studytrack/core/platform/desktop_platform.dart';
 import 'package:studytrack/features/analytics/data/analytics_repository_impl.dart';
 import 'package:studytrack/features/home/presentation/home_providers.dart';
 import 'package:studytrack/features/goals/data/achievements_repository_impl.dart';
@@ -81,9 +81,11 @@ Future<void> main() async {
   // Уведомления: инициализируем до первого кадра, чтобы не пропустить
   // нажатие, которым запустили приложение. Сбой не мешает запуску.
   final taps = NotificationTaps();
-  // В браузере уведомлений нет: подставляем пустую реализацию.
-  final NotificationScheduler scheduler =
-      kIsWeb ? const NoopNotificationScheduler() : LocalNotificationScheduler();
+  // В браузере и на компьютере запланированных уведомлений нет:
+  // подставляем пустую реализацию.
+  final NotificationScheduler scheduler = hasNoScheduledNotifications
+      ? const NoopNotificationScheduler()
+      : LocalNotificationScheduler();
   try {
     await scheduler.init(onOpen: taps.add);
   } catch (error) {

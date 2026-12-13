@@ -1,0 +1,48 @@
+name: Build Windows
+
+# Собирает программу для Windows и кладёт её в архив.
+# Запуск: вкладка Actions -> "Build Windows" -> Run workflow,
+# либо автоматически при публикации релиза (тег вида v1.0.0).
+on:
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - run: flutter --version
+
+      # Папки windows/ в репозитории нет: создаём её здесь, на сервере.
+      - run: flutter create --platforms=windows .
+
+      - run: flutter pub get
+
+      - run: flutter build windows --release
+
+      - name: Pack
+        shell: pwsh
+        run: |
+          Compress-Archive -Path build/windows/x64/runner/Release/* -DestinationPath StudyTrack-windows.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: StudyTrack-windows
+          path: StudyTrack-windows.zip
+
+      - name: Attach to release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: StudyTrack-windows.zip

@@ -1784,5 +1784,5 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get remindersWebNoteBody =>
-      'The web version cannot show pop-up notifications while it is closed. Open the app to see what is due.';
+      'This version cannot show pop-up notifications while the app is closed. Open the app to see what is due.';
 }
