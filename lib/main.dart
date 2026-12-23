@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -8,6 +10,8 @@ import 'package:studytrack/core/backup/backup_providers.dart';
 import 'package:studytrack/core/backup/backup_files_factory.dart';
 import 'package:studytrack/core/constants/retention.dart';
 import 'package:studytrack/core/database/app_database.dart';
+import 'package:studytrack/core/desktop/desktop_shell.dart';
+import 'package:studytrack/core/desktop/windows_autostart.dart';
 import 'package:studytrack/core/database/database_provider.dart';
 import 'package:studytrack/core/notifications/local_notification_scheduler.dart';
 import 'package:studytrack/core/notifications/noop_notification_scheduler.dart';
@@ -27,7 +31,7 @@ import 'package:studytrack/features/settings/data/settings_repository_impl.dart'
 import 'package:studytrack/features/settings/presentation/settings_providers.dart';
 import 'package:studytrack/features/tasks/data/tasks_repository_impl.dart';
 
-Future<void> main() async {
+Future<void> main(List<String> args) async {
   WidgetsFlutterBinding.ensureInitialized();
 
   // Открываем базу и читаем настройки ДО первого кадра: так приложение
@@ -90,9 +94,24 @@ Future<void> main() async {
           ? const NoopNotificationScheduler()
           : LocalNotificationScheduler();
   try {
-    await scheduler.init(onOpen: taps.add);
+    await scheduler.init(
+      onOpen: (payload) {
+        taps.add(payload);
+        // Программа может быть спрятана в трее: показываем окно.
+        unawaited(showMainWindow());
+      },
+    );
   } catch (error) {
     debugPrint('Уведомления не запустились: ${error.runtimeType}');
+  }
+
+  // Окно и значок в трее (Windows): закрытие окна прячет программу.
+  try {
+    await setupDesktopShell(
+      startMinimized: args.contains(WindowsAutostart.minimizedFlag),
+    );
+  } catch (error) {
+    debugPrint('Трей не запустился: ${error.runtimeType}');
   }
 
   runApp(

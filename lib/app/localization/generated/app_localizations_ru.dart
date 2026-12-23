@@ -1797,9 +1797,21 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get remindersWinNoteTitle =>
-      'Уведомления приходят, пока приложение запущено';
+      'Напоминания приходят, пока программа запущена';
 
   @override
   String get remindersWinNoteBody =>
-      'Закройте окно не полностью, а только сверните его: тогда напоминания продолжат приходить. Если программа закрыта, уведомлений не будет.';
+      'Крестик в углу окна не выключает программу, а прячет её в значок у часов, и напоминания продолжают приходить. Чтобы закрыть совсем, нажмите на значок правой кнопкой и выберите «Выход».';
+
+  @override
+  String get trayTooltip => 'StudyTrack';
+
+  @override
+  String get trayOpen => 'Открыть StudyTrack';
+
+  @override
+  String get trayAutostart => 'Запускать вместе с Windows';
+
+  @override
+  String get trayQuit => 'Выход';
 }

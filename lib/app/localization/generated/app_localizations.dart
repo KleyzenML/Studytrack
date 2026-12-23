@@ -3336,14 +3336,38 @@ abstract class AppLocalizations {
   /// No description provided for @remindersWinNoteTitle.
   ///
   /// In en, this message translates to:
-  /// **'Notifications arrive while the app is running'**
+  /// **'Notifications arrive while the program is running'**
   String get remindersWinNoteTitle;
 
   /// No description provided for @remindersWinNoteBody.
   ///
   /// In en, this message translates to:
-  /// **'Minimize the window instead of closing it and reminders keep arriving. If the program is closed, there are no notifications.'**
+  /// **'The close button does not quit the program: it hides it in the tray icon near the clock, and reminders keep arriving. To quit completely, right-click the icon and choose Quit.'**
   String get remindersWinNoteBody;
+
+  /// No description provided for @trayTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'StudyTrack'**
+  String get trayTooltip;
+
+  /// No description provided for @trayOpen.
+  ///
+  /// In en, this message translates to:
+  /// **'Open StudyTrack'**
+  String get trayOpen;
+
+  /// No description provided for @trayAutostart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start with Windows'**
+  String get trayAutostart;
+
+  /// No description provided for @trayQuit.
+  ///
+  /// In en, this message translates to:
+  /// **'Quit'**
+  String get trayQuit;
 }
 
 class _AppLocalizationsDelegate

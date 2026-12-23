@@ -1,5 +1,5 @@
 name: studytrack
-description: "A new Flutter project."
+description: "studytrackproject."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -50,6 +50,8 @@ dependencies:
   cross_file: ^0.3.5+5
   path_provider: ^2.1.6
   web: ^1.1.2
+  window_manager: 0.5.0
+  tray_manager: 0.5.0
 
 dev_dependencies:
   flutter_test:
@@ -76,6 +78,11 @@ flutter:
   # the material Icons class.
   uses-material-design: true
   generate: true
+  assets:
+    - assets/tray/tray.ico
+
+
+  
 
   # To add assets to your application, add an assets section, like this:
   # assets:

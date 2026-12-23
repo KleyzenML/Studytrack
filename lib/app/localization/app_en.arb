@@ -917,6 +917,10 @@
   "notificationChannelDescription": "Tasks, reminders and letters to yourself",
   "remindersWebNoteTitle": "Reminders work inside the app",
   "remindersWebNoteBody": "This version cannot show pop-up notifications while the app is closed. Open the app to see what is due.",
-  "remindersWinNoteTitle": "Notifications arrive while the app is running",
-  "remindersWinNoteBody": "Minimize the window instead of closing it and reminders keep arriving. If the program is closed, there are no notifications."
+  "remindersWinNoteTitle": "Notifications arrive while the program is running",
+  "remindersWinNoteBody": "The close button does not quit the program: it hides it in the tray icon near the clock, and reminders keep arriving. To quit completely, right-click the icon and choose Quit.",
+  "trayTooltip": "StudyTrack",
+  "trayOpen": "Open StudyTrack",
+  "trayAutostart": "Start with Windows",
+  "trayQuit": "Quit"
 }

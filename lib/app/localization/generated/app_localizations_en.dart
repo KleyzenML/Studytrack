@@ -1788,9 +1788,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get remindersWinNoteTitle =>
-      'Notifications arrive while the app is running';
+      'Notifications arrive while the program is running';
 
   @override
   String get remindersWinNoteBody =>
-      'Minimize the window instead of closing it and reminders keep arriving. If the program is closed, there are no notifications.';
+      'The close button does not quit the program: it hides it in the tray icon near the clock, and reminders keep arriving. To quit completely, right-click the icon and choose Quit.';
+
+  @override
+  String get trayTooltip => 'StudyTrack';
+
+  @override
+  String get trayOpen => 'Open StudyTrack';
+
+  @override
+  String get trayAutostart => 'Start with Windows';
+
+  @override
+  String get trayQuit => 'Quit';
 }
